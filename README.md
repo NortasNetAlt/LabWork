@@ -26,13 +26,7 @@
 
 ### Блок-схема
 
-```mermaid
-flowchart TD
-    A(["Начало"]) --> B[/"Ввод целых чисел A, B"/]
-    B --> C["condition = (A % 2 == 0 && B % 2 != 0) || (A % 2 != 0 && B % 2 == 0)"]
-    C --> D[/"Вывод condition (1 — на 4 части, 0 — на 6)"/]
-    D --> E(["Конец"])
-```
+<img width="724" height="944" alt="lab4_flowchart" src="https://github.com/user-attachments/assets/d0758c89-d6c2-4ee4-9294-a37c49af711f" />
 
 # 2. Реализация программы
 
@@ -135,18 +129,7 @@ z=25.001
 9. Вывести результат на экран с точностью до 4 знаков после запятой.
 
 # Блок-схема
-
-```mermaid
-flowchart TD
-    A(["Начало"]) --> B["x = 6.251, y = 0.827, z = 25.001"]
-    B --> C["t1 = y ^ (|x|^(1/3))"]
-    C --> D["t2 = cos³(y)"]
-    D --> E["d = |x - y|"]
-    E --> F["num = d * (1 + sin²(z) / sqrt(x + y))<br/>den = exp(d) + x / 2"]
-    F --> G["b = t1 + t2 * (num / den)"]
-    G --> H[/"Вывод b (%.4f)"/]
-    H --> I(["Конец"])
-```
+<img width="804" height="1574" alt="lab5_flowchart" src="https://github.com/user-attachments/assets/c67e1541-548e-4241-a2f2-2cda046611ed" />
 
 # 2. Реализация программы
 
@@ -287,25 +270,7 @@ b = 0.7121
 
 ### Блок-схема
 
-```mermaid
-flowchart TD
-    A(["Начало"]) --> B[/"Ввод number (scan_status = scanf)"/]
-    B --> C{"switch (scan_status)<br/>scan_status == 1?"}
-    C -- "default" --> E1[/"Вывод: Ошибка ввода"/]
-    E1 --> Z(["Конец"])
-    C -- "case 1" --> D["tens = number / 10"]
-    D --> F{"switch (tens)<br/>1..9 или -9..-1?"}
-    F -- "default" --> E2[/"Вывод: Число не двузначное"/]
-    E2 --> Z
-    F -- "case 1..9" --> G1["last = number % 10"]
-    F -- "case -9..-1" --> G2["last = -(number % 10)"]
-    G1 --> H{"switch (last)<br/>last ∈ {2, 3, 5, 7}?"}
-    G2 --> H
-    H -- "case 2, 3, 5, 7" --> O1[/"Вывод: Цифра является простым числом"/]
-    H -- "case 0, 1, 4, 6, 8, 9" --> O2[/"Вывод: Цифра не является простым числом"/]
-    O1 --> Z
-    O2 --> Z
-```
+<img width="1400" height="2034" alt="lab7_flowchart" src="https://github.com/user-attachments/assets/0ea40c9f-6bfb-4fd6-bf31-43d8498a2e59" />
 
 # 2. Реализация программы
 
