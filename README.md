@@ -50,9 +50,9 @@
 
 int main(void)
 {
-	int a;		/* уровень голода Вани */
-	int b;		/* уровень голода Пети */
-	int condition;	/* результат условия: 1 — резать на 4 части, 0 — на 6 */
+	int a;	
+	int b;
+	int condition;
 
 	setlocale(LC_ALL, "RUS");
 	system("chcp 1251 > nul");
@@ -292,10 +292,10 @@ b = 0.7121
 
 int main(void)
 {
-	int number;		/* введённое пользователем число */
-	int tens_digit;		/* число десятков для проверки двузначности */
-	int last_digit;		/* последняя цифра числа */
-	int scan_status;	/* результат чтения функцией scanf */
+	int number;
+	int tens_digit;
+	int last_digit;
+	int scan_status;
 
 	setlocale(LC_ALL, "RUS");
 	system("chcp 1251 > nul");
@@ -307,7 +307,6 @@ int main(void)
 	scan_status = scanf("%d", &number);
 	switch (scan_status) {
 	case SUCCESS_READ:
-		/* целое число успешно считано */
 		break;
 	default:
 		printf("Ошибка ввода: необходимо ввести целое число.\n");
@@ -325,7 +324,6 @@ int main(void)
 	case 7:
 	case 8:
 	case 9:
-		/* положительное двузначное число: от 10 до 99 */
 		last_digit = number % DECIMAL_BASE;
 		break;
 	case -1:
@@ -337,7 +335,6 @@ int main(void)
 	case -7:
 	case -8:
 	case -9:
-		/* отрицательное двузначное число: от -99 до -10 */
 		last_digit = -(number % DECIMAL_BASE);
 		break;
 	default:
@@ -350,7 +347,6 @@ int main(void)
 	case 3:
 	case 5:
 	case 7:
-		/* простые однозначные числа */
 		printf("Последняя цифра числа %d (%d) является "
 			"простым числом.\n", number, last_digit);
 		break;
@@ -360,7 +356,6 @@ int main(void)
 	case 6:
 	case 8:
 	case 9:
-		/* 0 и 1 не являются простыми; 4, 6, 8, 9 — составные */
 		printf("Последняя цифра числа %d (%d) не является "
 			"простым числом.\n", number, last_digit);
 		break;
